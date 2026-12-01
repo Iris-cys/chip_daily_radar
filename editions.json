@@ -1,7 +1,86 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T00:54:48.827Z",
+  "updated_at": "2026-12-01T00:23:24.183Z",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "kind": "brief",
+      "title": "AI芯片的软件兑现与光互联导入｜检索截止 08:23（北京时间）",
+      "read_minutes": 5,
+      "public_reviewed": true,
+      "highlights": [
+        "AWS Neuron 2.34.0发布：vLLM推理支持转正式可用，设备端动态分支进入新版本。",
+        "Sivers披露1.6T光互联仍在试制与客户认证前期，潜在项目金额不能当作已获订单。",
+        "NVIDIA将要求非美国新型云服务商使用Fleet Intelligence；新增的是合规使用要求，而非新芯片发布。"
+      ],
+      "items": [
+        {
+          "category": "AI加速器 / 软件生态",
+          "title": "Neuron 2.34.0：推理支持转正式可用，动态控制流扩展编程能力",
+          "evidence": "AWS官方更新说明与版本发布页，属于厂商软件发布信息。",
+          "event_date": "发布及版本日期：2026-11-30。",
+          "stage": "软件版本已发布；vLLM Neuron正式可用，其他组件仍各有测试阶段。",
+          "what": "AWS发布Neuron 2.34.0。大模型推理框架vLLM的Neuron支持转为正式可用；NKI 0.8.0允许计算内核根据设备上算出的值，在运行时选择分支和循环次数。",
+          "why": "前者推动Trainium从模型能运行走向服务部署，后者减少把执行路径提前固定的限制。与只比较芯片峰值算力相比，这些变化直接关系到开发者能否表达实际算法、持续利用硬件。",
+          "caveat": "这是软件交付增量，不是新一代Trainium发布。正式可用只适用于对应组件，不能推及整个工具栈；本期没有独立实测，不作性能排名。",
+          "sources": [
+            {
+              "label": "AWS Neuron官方更新说明",
+              "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/about-neuron/whats-new.html"
+            },
+            {
+              "label": "Neuron 2.34.0官方版本说明",
+              "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/release-notes/2.34.0.html"
+            }
+          ]
+        },
+        {
+          "category": "光互联 / 供应链",
+          "title": "Sivers：1.6T合作接近试制，订单与机会池要分开看",
+          "evidence": "Sivers第三季度业绩公告，已读取官网全文；项目阶段与计划均为公司披露。",
+          "event_date": "发布：2026-11-30 18:00中欧时间，即北京时间12月1日01:00；季度数据对应2026年第三季度。",
+          "stage": "1.6T项目试制计划与客户认证准备；其他项目分别处于制造、订单或评估阶段。",
+          "what": "公司称，与Jabil推进的1.6T光互联计划12月进行测试版试制，2027年第一季度开始客户认证。其16亿美元机会池是2027—2031年非约束性潜在收入；已披露首批订单合计1640万美元，覆盖光子与无线项目，不能全部算成AI光模块订单。",
+          "why": "相比笼统的客户兴趣，这次给出了试制、认证的时间节点。产业跟踪应接着看认证通过、重复订单及交付，才能判断技术合作何时转成稳定供应。",
+          "caveat": "试制、认证与量产是不同阶段；公司预计的收入拐点尚非实现结果。上述金额口径与覆盖期间不同，不能相除计算订单转化率。",
+          "sources": [
+            {
+              "label": "Sivers第三季度官方公告",
+              "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection/"
+            }
+          ]
+        },
+        {
+          "category": "GPU产业 / 供应管理",
+          "title": "NVIDIA扩大合规要求，覆盖交付后的设备核验",
+          "evidence": "NVIDIA 11月30日官方公告；Reuters同日报道核实了公司宣布该措施。具体规则适用范围仍须回到监管原文。",
+          "event_date": "发布及措施宣布：2026-11-30，美国东部时间。",
+          "stage": "公司宣布实施与扩大合规流程，不是监管机关新法条发布。",
+          "what": "NVIDIA称，将要求非美国Neocloud，即以AI算力为主的新型云服务商，使用Fleet Intelligence，供客户核验产品身份与位置以应对美国工业与安全局审计，并继续开展交付后现场核验。",
+          "why": "相较一次性交货审查，供应关系还延伸至设备部署与后续访问管理。我的判断是，相关云商的资产记录与运维配合会更重要，但影响规模目前无法量化。",
+          "caveat": "公告不能证明所有库存均可被自动定位，也不能据此判断具体客户违规。本文只报告企业措施，不提供法规适用结论。",
+          "sources": [
+            {
+              "label": "NVIDIA官方公告",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+            },
+            {
+              "label": "Reuters报道转载",
+              "url": "https://www.aol.com/articles/nvidia-deploy-tracking-tools-curb-140610000.html"
+            }
+          ]
+        }
+      ],
+      "lesson": {
+        "title": "拆懂：设备自己选分支，为什么是架构问题？",
+        "paragraphs": [
+          "以下是通用工程背景与验证推演，不是AWS实测。把计算内核理解为设备执行的一小段程序。静态控制流像事先排好的指令表；动态控制流则允许先读结果，再决定走哪条路、重复几次。就像RTL状态机根据返回值跳转，而不是固定走完所有状态。",
+          "它解决的是结果依赖：例如只继续处理满足条件的数据，条件要运行后才知道。若每次都交回主机判断，会增加往返与同步；把分支留在设备上可减少这种调度，但收益取决于负载。代价是执行时长更难预测、资源占用更不均匀，软件表达更灵活也要求更多可观测性。",
+          "验证可以从零次、一次、很多次循环，以及各个分支组合开始，再叠加存储反压。重点检查跳转前后的数据依赖、异步搬运是否完成、退出后资源是否释放；并行任务走不同路径时，同步点能否到达也应纳入检查。性能观测应同时记录计算忙碌、访存等待与主机空等，避免只看到内核运行更久，就误判为利用率提高。"
+        ]
+      },
+      "takeaway": "我的判断：AI基础设施的兑现，越来越取决于软件能部署、互联能通过客户认证、设备能持续运营。今天确认的是版本发布与公司披露的阶段，应用收益和规模交付仍待后续证据。"
+    },
     {
       "date": "2026-11-30",
       "kind": "brief",
