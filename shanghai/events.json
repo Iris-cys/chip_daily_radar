@@ -1,0 +1,157 @@
+{
+  "updated": "2026-12-02",
+  "editions": [
+    {
+      "date": "2026-12-02",
+      "weekend": "2026-12-05 至 2026-12-06",
+      "events": [
+        {
+          "id": "20261206-marathon",
+          "category": "运动赛事",
+          "title": "上海马拉松 · 30周年",
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "place": "外滩金牛广场（起点）",
+          "cost": "观赛无需参赛报名；观赛区域以公告为准",
+          "status": "观赛推荐",
+          "deadline": "2026-05-29",
+          "note": "正赛7:00起跑。适合感受城市路跑氛围，了解赛事补给、组织与配速文化；不要进入封闭赛道。",
+          "sources": [
+            {
+              "name": "市体育局参赛攻略（文旅平台）",
+              "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=325e7c38f1264603b0ce1bb85f817f34"
+            },
+            {
+              "name": "中国马拉松",
+              "url": "https://chinamarathon.com/events/64264"
+            }
+          ]
+        },
+        {
+          "id": "20261205-shenai",
+          "category": "运动赛事",
+          "title": "申爱跑 · 6公里健康跑",
+          "start": "2026-12-05",
+          "end": "2026-12-05",
+          "place": "上海（路线以组委会公告为准）",
+          "cost": "参赛费用以原公告为准",
+          "status": "报名已截止",
+          "deadline": "",
+          "note": "本次已过缴费截止日，可关注明年短距离大众赛事；不要通过非官方渠道购买名额。",
+          "sources": [
+            {
+              "name": "上海本地宝报名公告",
+              "url": "https://sh.bendibao.com/news/202679/307509.shtm"
+            },
+            {
+              "name": "竞赛规程",
+              "url": "https://m.sh.bendibao.com/news/307599.html"
+            }
+          ]
+        },
+        {
+          "id": "20261205-chongming",
+          "category": "户外探索",
+          "title": "环崇明岛骑游大会 · 东滩站",
+          "start": "2026-12-05",
+          "end": "2026-12-06",
+          "place": "崇明 · 海上星空营地",
+          "cost": "费用及余位待核实",
+          "status": "报名待核实",
+          "deadline": "",
+          "note": "适合关注骑行、岛屿风光与户外运动社群。出发前确认距离、装备要求、交通和报名状态。",
+          "sources": [
+            {
+              "name": "野途赛事页",
+              "url": "https://wildto.com/event/11703.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-sportexpo",
+          "category": "新鲜体验",
+          "title": "上海国际赛事文化及体育用品博览会",
+          "start": "2026-12-03",
+          "end": "2026-12-05",
+          "place": "具体场馆以展会登记信息为准",
+          "cost": "门票及登记方式待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "关注跑步、户外装备、体育科技和运动社群，适合了解新项目及线下运动资源。",
+          "sources": [
+            {
+              "name": "上海市政府12月展会预告",
+              "url": "https://www.shanghai.gov.cn/nw17239/20261201/28e35681c9974c5482ace1b65b9a902a.html"
+            },
+            {
+              "name": "市会展业公共信息服务平台",
+              "url": "https://expo.sww.sh.gov.cn/browser/search-entp-index.jspx?code=SEARCH"
+            }
+          ]
+        },
+        {
+          "id": "20261206-giacometti",
+          "category": "文化艺术",
+          "title": "塑我此生：贾科梅蒂艺术大展",
+          "start": "2026-07-17",
+          "end": "2026-12-06",
+          "place": "上海民生现代美术馆",
+          "cost": "票价待核实",
+          "status": "即将闭幕",
+          "deadline": "",
+          "note": "以雕塑、绘画和档案理解艺术家的创作生涯，周末是展期最后两天。",
+          "sources": [
+            {
+              "name": "上海市政府开幕报道",
+              "url": "https://www.shanghai.gov.cn/nw4411/20260717/1c68ed1456b14a748bcb0185c94cf164.html"
+            },
+            {
+              "name": "市文旅局展览指南",
+              "url": "https://whlyj.sh.gov.cn/yshd/20261030/3eb3ba2bda464a67a2ea1cd474813639.html"
+            }
+          ]
+        },
+        {
+          "id": "20261227-westbund",
+          "category": "运动赛事",
+          "title": "上海西岸10K",
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "place": "西岸穹顶艺术中心北广场（龙腾大道2350号）",
+          "cost": "参赛费128元（原报名价）",
+          "status": "报名已截止",
+          "deadline": "2026-11-22",
+          "note": "8:18开跑。原定11月18—22日报名，不能当作仍可报名的机会；可关注观赛及下一届。",
+          "sources": [
+            {
+              "name": "上海本地宝报名攻略",
+              "url": "https://sh.bendibao.com/news/20261118/310464.shtm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "上海本地宝 · 近期活动",
+      "url": "https://sh.bendibao.com/xiuxian/"
+    },
+    {
+      "name": "上海本地宝 · 赛事活动",
+      "url": "https://sh.bendibao.com/news/list_17_1289_1.htm"
+    },
+    {
+      "name": "上海市文化和旅游局",
+      "url": "https://whlyj.sh.gov.cn/"
+    },
+    {
+      "name": "上海市体育局",
+      "url": "https://tyj.sh.gov.cn/"
+    },
+    {
+      "name": "上海市政府",
+      "url": "https://www.shanghai.gov.cn/"
+    }
+  ]
+}
