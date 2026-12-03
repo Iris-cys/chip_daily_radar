@@ -1,6 +1,272 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "weekend": "2026-12-05 至 2026-12-06",
+      "events": [
+        {
+          "id": "20261205-doai",
+          "category": "新鲜体验",
+          "title": "DOAI 全球AI创客大会",
+          "start": "2026-12-05",
+          "end": "2026-12-06",
+          "place": "长宁·乐动虹桥",
+          "cost": "平台标注免费",
+          "status": "报名待核实",
+          "deadline": "",
+          "note": "体验创客论坛、市集与赛事，观察技术如何转化为产品；名额及官方入口待确认。",
+          "sources": [
+            {
+              "name": "联谱活动列表",
+              "url": "https://lianpu.com/city/shanghai"
+            }
+          ]
+        },
+        {
+          "id": "20261205-juci",
+          "category": "体验课程",
+          "title": "非遗锔瓷手作体验",
+          "start": "2026-12-05",
+          "end": "2026-12-05",
+          "place": "普陀区文化馆六楼非遗传习室，兰溪路138号",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "14:00，通过上海普陀文旅微信公众号预约；体验传统修复工艺如何变成现代饰品。",
+          "sources": [
+            {
+              "name": "在场活动汇总",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20260924-computing",
+          "category": "文化艺术",
+          "title": "计算万千世界",
+          "start": "2026-09-24",
+          "end": "2027-02-14",
+          "place": "西岸美术馆，龙腾大道2600号",
+          "cost": "票价待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "从生成艺术、3D打印到网络图像，理解计算机与艺术设计的共同演化。",
+          "sources": [
+            {
+              "name": "在场展览汇总",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20261205-dunhuang",
+          "category": "人文社科",
+          "title": "从敦煌到钱塘：古籍版画与残唐五代",
+          "start": "2026-12-05",
+          "end": "2026-12-05",
+          "place": "上海图书馆东馆B1黄厅",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "14:00—16:00，认识古代印刷、图像传播与历史文献；以图书馆公告确认场地及名额。",
+          "sources": [
+            {
+              "name": "在场讲座汇总",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20261206-economy",
+          "category": "人文社科",
+          "title": "浩然讲堂：中国经济从何处寻求机遇",
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "place": "上海交通大学徐汇校区浩然高科技大厦306",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "18:30，陆铭教授主讲；了解经济增长与城市发展的视角，校外入校及报名待确认。",
+          "sources": [
+            {
+              "name": "上海讲座",
+              "url": "https://www.shanghailecture.com/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-cdce",
+          "category": "科学科技",
+          "title": "国际数据中心及云计算产业展览会",
+          "start": "2026-12-03",
+          "end": "2026-12-05",
+          "place": "上海新国际博览中心，龙阳路2345号",
+          "cost": "专业观众免费",
+          "status": "现场登记",
+          "deadline": "",
+          "note": "12月5日9:00—15:00，提前30分钟停止入场；可凭名片现场登记。观察算力设施、电力和散热产业链。",
+          "sources": [
+            {
+              "name": "主办方参观须知",
+              "url": "https://www.cdc-expo.com/CDCE/visitor/visitinfo/trad"
+            }
+          ]
+        },
+        {
+          "id": "20261212-poetry",
+          "category": "人文社科",
+          "title": "古典诗词的社会功能",
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "place": "宝山区图书馆四楼多功能厅",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "关注上海市宝山区图书馆公众号后续报名；从社会史角度理解诗歌。",
+          "sources": [
+            {
+              "name": "宝山区政府活动指南",
+              "url": "https://www.shanghai.gov.cn/nw17239/20261202/f9bc49a95cb449589c6f22635a80f7a6.html"
+            }
+          ]
+        },
+        {
+          "id": "20261218-citizenart",
+          "category": "文化艺术",
+          "title": "风华视界：上海市民艺术大展",
+          "start": "2026-12-18",
+          "end": "2027-01-03",
+          "place": "上海环球港四楼环球大厅；另有普陀区文化馆及刘海粟美术馆分馆",
+          "cost": "待核实",
+          "status": "参观待核实",
+          "deadline": "",
+          "note": "环球港展区10:00—22:00；观察普通市民的摄影、书法与美术创作，其他展区开放时间见公告。",
+          "sources": [
+            {
+              "name": "普陀区政府展览指南",
+              "url": "https://www.shanghai.gov.cn/nw17239/20261202/a69fe2b8bc8f4f4bbb37861a96cc8e69.html"
+            }
+          ]
+        },
+        {
+          "id": "20261226-egypt",
+          "category": "人文社科",
+          "title": "此山与他山：《亡灵书》",
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "place": "上海图书馆淮海路馆四楼多功能厅",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "14:00，金寿福教授主讲；从古埃及文献理解不同文明的生死观。",
+          "sources": [
+            {
+              "name": "上海讲座",
+              "url": "https://www.shanghailecture.com/"
+            }
+          ]
+        },
+        {
+          "id": "20261205-popping",
+          "category": "体验课程",
+          "title": "POPPING机械舞课程",
+          "start": "2026-12-04",
+          "end": "2027-01-02",
+          "place": "颛桥镇光华路79号",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "每周五、周六19:30—21:30；体验肌肉控制、节奏和街舞文化，课程资格及余位待确认。",
+          "sources": [
+            {
+              "name": "在场活动汇总",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20261206-marathon",
+          "category": "运动赛事",
+          "title": "上海马拉松 · 30周年",
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "place": "外滩金牛广场（起点）",
+          "cost": "观赛无需参赛报名；观赛区域以公告为准",
+          "status": "观赛推荐",
+          "deadline": "2026-05-29",
+          "note": "正赛7:00起跑。适合感受城市路跑氛围，了解赛事补给、组织与配速文化；不要进入封闭赛道。",
+          "sources": [
+            {
+              "name": "市体育局参赛攻略（文旅平台）",
+              "url": "https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=325e7c38f1264603b0ce1bb85f817f34"
+            },
+            {
+              "name": "中国马拉松",
+              "url": "https://chinamarathon.com/events/64264"
+            }
+          ]
+        },
+        {
+          "id": "20261205-chongming",
+          "category": "户外探索",
+          "title": "环崇明岛骑游大会 · 东滩站",
+          "start": "2026-12-05",
+          "end": "2026-12-06",
+          "place": "崇明 · 海上星空营地",
+          "cost": "费用及余位待核实",
+          "status": "报名待核实",
+          "deadline": "",
+          "note": "适合关注骑行、岛屿风光与户外运动社群。出发前确认距离、装备要求、交通和报名状态。",
+          "sources": [
+            {
+              "name": "野途赛事页",
+              "url": "https://wildto.com/event/11703.html"
+            }
+          ]
+        },
+        {
+          "id": "20261206-giacometti",
+          "category": "文化艺术",
+          "title": "塑我此生：贾科梅蒂艺术大展",
+          "start": "2026-07-17",
+          "end": "2026-12-06",
+          "place": "上海民生现代美术馆",
+          "cost": "票价待核实",
+          "status": "即将闭幕",
+          "deadline": "",
+          "note": "以雕塑、绘画和档案理解艺术家的创作生涯，周末是展期最后两天。",
+          "sources": [
+            {
+              "name": "上海市政府开幕报道",
+              "url": "https://www.shanghai.gov.cn/nw4411/20260717/1c68ed1456b14a748bcb0185c94cf164.html"
+            },
+            {
+              "name": "市文旅局展览指南",
+              "url": "https://whlyj.sh.gov.cn/yshd/20261030/3eb3ba2bda464a67a2ea1cd474813639.html"
+            }
+          ]
+        },
+        {
+          "id": "20261227-westbund",
+          "category": "运动赛事",
+          "title": "上海西岸10K",
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "place": "西岸穹顶艺术中心北广场（龙腾大道2350号）",
+          "cost": "参赛费128元（原报名价）",
+          "status": "报名已截止",
+          "deadline": "2026-11-22",
+          "note": "8:18开跑。原定11月18—22日报名，不能当作仍可报名的机会；可关注观赛及下一届。",
+          "sources": [
+            {
+              "name": "上海本地宝报名攻略",
+              "url": "https://sh.bendibao.com/news/20261118/310464.shtm"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "weekend": "2026-12-05 至 2026-12-06",
