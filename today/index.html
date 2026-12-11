@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172922">
+<title>每日总览 · 芯片、生活、AI</title>
+<style>
+:root{color-scheme:light;--ink:#172922;--muted:#52625a;--line:#d5dcd2;--paper:#f6f5ee;--accent:#225d48}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main{max-width:1150px;margin:auto;padding:clamp(18px,5vw,64px)}
+h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.1;margin:.15em 0 .3em;letter-spacing:-.05em}
+h2{margin:0;font-size:1.4rem}
+time,.status,small{color:var(--muted);font-size:.85rem}
+nav{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+nav a{border:1px solid var(--line);border-radius:99px;padding:.3rem .85rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+section{display:flex;flex-direction:column;min-width:0;padding:1.25rem;background:#fffefa;border:1px solid var(--line);border-radius:14px;border-top:4px solid var(--accent)}
+#life{border-top-color:#936334}
+#ai{border-top-color:#65529a}
+ul{padding:0;margin:0 0 1.2rem;list-style:none}
+li{border-top:1px solid var(--line);padding:.75rem 0;overflow-wrap:anywhere}
+li small{display:block;margin-top:.2rem}
+.more{margin-top:auto}
+@media(max-width:770px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+  <header>
+    <time id="today"></time>
+    <h1>每日总览</h1>
+    <nav aria-label="栏目">
+      <a href="#chip">芯片</a>
+      <a href="#life">生活</a>
+      <a href="#ai">AI 进展</a>
+    </nav>
+  </header>
+  <div class="grid">
+    <section id="chip">
+      <h2>芯片行业与架构</h2>
+      <p class="status" aria-live="polite">正在读取日报</p>
+      <ul></ul>
+      <a class="more" href="../">完整日报与归档 →</a>
+    </section>
+    <section id="life">
+      <h2>上海生活探索</h2>
+      <p class="status" aria-live="polite">正在读取周末活动</p>
+      <ul></ul>
+      <a class="more" href="../shanghai/">全部周末活动 →</a>
+    </section>
+    <section id="ai">
+      <h2>AI 进展</h2>
+      <p class="status" aria-live="polite">正在读取 AIHOT 精选</p>
+      <ul></ul>
+      <a class="more" href="https://aihot.news/">AIHOT 完整精选 →</a>
+    </section>
+  </div>
+</main>
+<script>
+const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Shanghai'}).format(new Date());
+const dateLabel = document.querySelector('#today');
+dateLabel.dateTime = today;
+dateLabel.textContent = today + ' · 北京时间';
+
+async function readFeed(url) {
+  const response = await fetch(url, {signal: AbortSignal.timeout(8000)});
+  if (!response.ok) throw new Error('Feed returned ' + response.status);
+  return response.json();
+}
+
+function latestEdition(data) {
+  return data.editions.filter(edition => edition.date <= today)
+    .sort((a, b) => b.date.localeCompare(a.date))[0];
+}
+
+async function render(sectionId, getEntries) {
+  const section = document.getElementById(sectionId);
+  const status = section.querySelector('.status');
+  const list = section.querySelector('ul');
+  try {
+    const {label, entries, empty} = await getEntries();
+    status.textContent = entries.length ? label : empty;
+    for (const {title, detail, url} of entries) {
+      const row = document.createElement('li');
+      if (typeof url === 'string' && url.startsWith('https://')) {
+        const link = document.createElement('a');
+        link.href = url;
+        link.textContent = title;
+        row.append(link);
+      } else {
+        row.textContent = title;
+      }
+      if (detail) {
+        const note = document.createElement('small');
+        note.textContent = detail;
+        row.append(note);
+      }
+      list.append(row);
+    }
+  } catch {
+    status.textContent = '暂时无法读取，请打开下方原站。';
+  }
+}
+
+render('chip', async () => {
+  const edition = latestEdition(await readFeed('../editions.json'));
+  return {
+    label: (edition.date === today ? '今日更新 · ' : '最近一期 · ') + edition.date,
+    entries: (edition.highlights ?? []).slice(0, 3).map(title => ({title})),
+    empty: '本期暂无摘要，请查看完整日报。'
+  };
+});
+
+render('life', async () => {
+  const edition = latestEdition(await readFeed('../shanghai/events.json'));
+  return {
+    label: '本期周末 · ' + edition.weekend,
+    entries: edition.events.filter(event => (event.end || event.start) >= today)
+      .slice(0, 4).map(event => ({
+        title: event.title,
+        detail: [event.start, event.place, event.status].filter(Boolean).join(' · '),
+        url: event.sources?.[0]?.url
+      })),
+    empty: '本期活动已结束，下一期更新后会在这里显示。'
+  };
+});
+
+render('ai', async () => {
+  const feed = await readFeed('https://aihot.news/api/v1/items?mode=selected&window=24h&limit=4');
+  return {
+    label: '过去 24 小时 · AIHOT 精选',
+    entries: feed.items.map(item => ({
+      title: item.title,
+      detail: item.source?.name,
+      url: item.links?.aihot
+    })),
+    empty: '过去 24 小时暂无精选。'
+  };
+});
+</script>
+</html>
