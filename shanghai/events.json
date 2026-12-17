@@ -1,6 +1,222 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "weekend": "2026-12-19 至 2026-12-20",
+      "events": [
+        {
+          "id": "20261219-ai-art",
+          "category": "科学科技",
+          "title": "AI时代的科学与艺术公益科普演讲会",
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "place": "上海美术馆0米多功能厅",
+          "cost": "免费",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "13:30；从科学与艺术的交叉角度认识AI，官方公众号报名，余位及成人单独参与条件待核实。",
+          "sources": [
+            {
+              "name": "市文旅局",
+              "url": "https://whlyj.sh.gov.cn/wbzx/20261201/b9fb0607879c4f02a6ac27386fa241ba.html"
+            }
+          ]
+        },
+        {
+          "id": "20261220-guanliang",
+          "category": "城市探索",
+          "title": "ArtWalk：走进关良的戏画人生",
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "place": "上海中国画院、上海京剧传习馆等（集合点待核实）",
+          "cost": "免费",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "14:00；通过城市步行理解京剧、现代绘画与中西艺术交流，公众号预约。",
+          "sources": [
+            {
+              "name": "市文旅局",
+              "url": "https://whlyj.sh.gov.cn/wbzx/20261201/b9fb0607879c4f02a6ac27386fa241ba.html"
+            }
+          ]
+        },
+        {
+          "id": "20261114-liujiakun",
+          "category": "文化艺术",
+          "title": "刘家琨：明月构想",
+          "start": "2026-11-14",
+          "end": "2027-02-28",
+          "place": "上海当代艺术博物馆7楼，苗江路678号",
+          "cost": "60元",
+          "status": "展览开放（票务待核实）",
+          "deadline": "",
+          "note": "通过模型和图纸观察建筑如何回应普通人的生活、公共空间与地方材料。",
+          "sources": [
+            {
+              "name": "上海市文旅推广网",
+              "url": "https://www1.meet-in-shanghai.net/cn/news/four-exhibitions-open-together-the-great-chimney-invites-you-to-wander-between-architecture-and-art-494657/"
+            },
+            {
+              "name": "澎湃展讯",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34639788"
+            }
+          ]
+        },
+        {
+          "id": "20261219-nomad",
+          "category": "人文社科",
+          "title": "当一名史学博士闯入戈壁草原：游牧文明的昨天与今天",
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "place": "上海图书馆东馆7楼阅读推广区",
+          "cost": "待核实",
+          "status": "预约待核实",
+          "deadline": "",
+          "note": "14:00—16:00；从定居城市之外理解游牧社会的历史与生活。第三方活动清单，出发前向上图确认。",
+          "sources": [
+            {
+              "name": "在场周末清单",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20261219-bada",
+          "category": "文化艺术",
+          "title": "大音希声：八大山人诞辰四百周年书画艺术大展",
+          "start": "2026-12-19",
+          "end": "2027-03-22",
+          "place": "上海博物馆东馆，世纪大道1952号",
+          "cost": "待核实",
+          "status": "展览预告",
+          "deadline": "",
+          "note": "观察水墨写意与留白如何表达思想；10:00—18:00，周二闭馆（法定节假日除外）。",
+          "sources": [
+            {
+              "name": "乐游上海官方展讯",
+              "url": "https://whlyj.sh.gov.cn/wbzx/20261209/8cf80f8d76764f15ac1d5c93d75c6da7.html"
+            },
+            {
+              "name": "上海博物馆年度展讯",
+              "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/I00004987"
+            }
+          ]
+        },
+        {
+          "id": "20261214-talent",
+          "category": "新鲜体验",
+          "title": "乐游上海·沪动新春全城才艺征集",
+          "start": "2026-12-14",
+          "end": "2027-01-15",
+          "place": "线上小红书投稿",
+          "cost": "公告未列费用",
+          "status": "报名中",
+          "deadline": "2027-01-15",
+          "note": "可投稿原创音乐、舞蹈、非遗或年俗内容，入选者有机会登台，非保证；按官方公告添加话题，留意作品宣传授权条款。",
+          "sources": [
+            {
+              "name": "上海发布官方公告",
+              "url": "https://www.shanghai.gov.cn/nw17239/20261216/4a30e45ac44147ca99b4416939bc06fa.html"
+            }
+          ]
+        },
+        {
+          "id": "20261218-yongchun",
+          "category": "文化艺术",
+          "title": "舞剧《咏春》",
+          "start": "2026-12-18",
+          "end": "2026-12-20",
+          "place": "上海大歌剧院",
+          "cost": "票价待核实",
+          "status": "票务待核实",
+          "deadline": "",
+          "note": "观察武术如何转化为舞蹈语言，结合香云纱非遗；场次及票务以剧院为准。",
+          "sources": [
+            {
+              "name": "沪小游公开文旅指南",
+              "url": "https://cmp.whlyj.sh.gov.cn/CMP/cmp_index.ac"
+            }
+          ]
+        },
+        {
+          "id": "20261219-musicvalley",
+          "category": "城市探索",
+          "title": "音乐谷水岸音乐汇（12月19日场）",
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "place": "上海音乐谷，1933老场坊等滨水街巷",
+          "cost": "免费（指南标注）",
+          "status": "现场安排待核实",
+          "deadline": "",
+          "note": "14:00—16:00；在工业历史建筑中体验公共空间与音乐，具体演出点位待确认。",
+          "sources": [
+            {
+              "name": "沪小游公开指南",
+              "url": "https://www1.meet-in-shanghai.net/cn/news/halfprice-park-tickets-free-waterfront-music-gathering-moomin-winter-special-exhibition-a-weekly-cultural-tourism-lifestyle-shanghai-mini-tour-guide-is-here%E2%86%92-908454/"
+            }
+          ]
+        },
+        {
+          "id": "20261218-citizenart",
+          "category": "文化艺术",
+          "title": "风华视界：第十一届上海市民艺术大展",
+          "start": "2026-12-18",
+          "end": "2027-01-03",
+          "place": "普陀区文化馆、环球港、刘海粟美术馆分馆",
+          "cost": "待核实",
+          "status": "展览预告",
+          "deadline": "",
+          "note": "从普通市民的摄影、书法与绘画认识大众创作；各展点开放时间不同，详见公告。",
+          "sources": [
+            {
+              "name": "普陀区政府展讯",
+              "url": "https://www.shanghai.gov.cn/nw17239/20261202/a69fe2b8bc8f4f4bbb37861a96cc8e69.html"
+            }
+          ]
+        },
+        {
+          "id": "20261217-bread",
+          "category": "跨文化交流",
+          "title": "长风大悦城面包风享节",
+          "start": "2026-12-17",
+          "end": "2026-12-20",
+          "place": "长风大悦城，大渡河路196号",
+          "cost": "消费自理，入场费用待核实",
+          "status": "现场安排待核实",
+          "deadline": "",
+          "note": "了解不同国家的节庆烘焙传统，如法国国王饼与意大利潘娜托尼。",
+          "sources": [
+            {
+              "name": "上海市政府英文网",
+              "url": "https://english.shanghai.gov.cn/en-LatestEvents/20261204/b526541fd36940a399b7f4a0641048de.html"
+            },
+            {
+              "name": "在场周末清单",
+              "url": "https://zainow.cn/shanghai/weekend/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-westbund",
+          "category": "运动赛事",
+          "title": "上海西岸10K",
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "place": "西岸穹顶艺术中心北广场",
+          "cost": "原参赛费128元",
+          "status": "报名已截止",
+          "deadline": "2026-11-22",
+          "note": "可关注观赛，非参赛机会；路线及交通以组委会为准。",
+          "sources": [
+            {
+              "name": "上海本地宝原报名公告",
+              "url": "https://sh.bendibao.com/news/20261118/310464.shtm"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "weekend": "2026-12-12 至 2026-12-13",
@@ -638,6 +854,14 @@
     {
       "name": "联谱上海活动列表",
       "url": "https://lianpu.com/city/shanghai"
+    },
+    {
+      "name": "沪小游·乐游上海公开文旅平台",
+      "url": "https://cmp.whlyj.sh.gov.cn/CMP/cmp_index.ac"
+    },
+    {
+      "name": "上海市文旅推广网",
+      "url": "https://www1.meet-in-shanghai.net/"
     }
   ]
 }
